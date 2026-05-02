@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+transformers
+sentencepiece
+torch
+sentence-transformers
+scikit-learn
+numpy
+pandas
+python-multipart
+datasets
+matplotlib

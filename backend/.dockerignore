@@ -1,0 +1,7 @@
+venv
+__pycache__
+*.pyc
+.DS_Store
+feedback.csv
+loss*.png
+data.csv

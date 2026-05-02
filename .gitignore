@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+node_modules/
+.env
+.DS_Store
+backend/venv/
+backend/__pycache__/
+backend/feedback.csv
+backend/.cache/
+frontend/node_modules/
+frontend/build/
+train-00000-of-00001.parquet
